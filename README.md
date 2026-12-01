@@ -14,3 +14,34 @@ The React Compiler is not enabled on this template because of its impact on dev 
 ## Expanding the Oxlint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+
+# Dynamic Greeting Dashboard
+
+A responsive React.js dashboard that displays dynamic greetings based on the current time.
+
+## Features
+- Dynamic morning, afternoon and evening greetings
+- Live digital clock
+- Current date display
+- Time-based background themes
+- Smooth animations and hover effects
+- Responsive design
+
+## Technologies Used
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Vite
+
+## Installation
+
+```bash
+npm install
+npm run dev
+```
+
+## Author
+Akshay Kumar
+
+GitHub: https://github.com/akshaykumarthokala
